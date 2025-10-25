@@ -1,0 +1,24 @@
+name: "Daniel Jiao"
+output_dir: "docs"
+
+navbar:
+  title: "Daniel Jiao"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "Résumé"
+      href: resume.html
+  right:
+    - text: "GitHub"
+      href: "https://github.com/dj2764"
+    - text: "LinkedIn"
+      href: "https://www.linkedin.com/in/danieljiao126071/"
+    - text: "Email"
+      href: "mailto:ddjiao@cumc.columbia.edu"
+
+output:
+  html_document:
+    theme: cerulean
+    toc: true
+    toc_float: true
+    css: styles.css

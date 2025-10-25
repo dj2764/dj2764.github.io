@@ -1,0 +1,44 @@
+---
+title: "Hi, I'm Daniel Jiao"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+    theme: cerulean
+    css: styles.css
+---
+
+<div style="text-align:center;">
+  <img src="Daniel Jiao.png" alt="Daniel Jiao" width="160" style="border-radius:50%; margin-bottom:15px;">
+  <h1 style="margin-bottom:0;">Hi, I'm Daniel Jiao</h1>
+  <h4 style="color:gray;">M.S. Biostatistics – Public Health Data Science | Columbia University</h4>
+</div>
+
+---
+
+# Welcome
+
+Hi! I’m **Daniel Jiao**, a graduate student at **Columbia University’s Mailman School of Public Health**, pursuing my **M.S. in Biostatistics – Public Health Data Science (PHDS)**.  
+
+I earned my **B.S. in Data Science** from the **University of Rochester**, where I concentrated in Economics and Public Health.
+
+My academic and research interests center on **data-driven public health**, **biostatistics**, and **epidemiological forecasting** — using time series models and machine learning to understand disease patterns and evaluate health policies.
+
+Outside of academics, I enjoy traveling, photography, and exploring diverse cuisines and cultures.
+
+---
+
+## Explore More
+
+<div style="font-size:1.1em; line-height:1.8;">
+📄 <a href="resume.html">My Résumé</a><br>
+💻 <a href="https://github.com/dj2764">GitHub Profile</a><br>
+💼 <a href="https://www.linkedin.com/in/danieljiao126071/">LinkedIn</a><br>
+✉️ <a href="mailto:ddjiao@cumc.columbia.edu">Email Me</a>
+</div>
+
+---
+
+<div style="text-align:center; margin-top:30px; font-style:italic; color:gray;">
+Thank you for visiting my site!
+</div>
