@@ -1,5 +1,5 @@
 ---
-title: "Résumé"
+title: "Resume"
 output:
   html_document:
     theme: cerulean
@@ -9,7 +9,7 @@ output:
 ---
 
 406-304-9519 · 
-[ddjiao@cumc.columbia.edu](mailto:dj2764@cumc.columbia.edu) · 
+[dj2764@cumc.columbia.edu](mailto:dj2764@cumc.columbia.edu) · 
 [github](https://github.com/dj2764) · 
 [LinkedIn](https://www.linkedin.com/in/danieljiao126071/)
 
@@ -32,29 +32,40 @@ Rochester, NY · *Dec 2024*
 Beijing, China · *Aug 2025 – Present*  
 - Support intelligent surveillance for infectious diseases (automatic detection & early warning).  
 - Lead data acquisition/cleaning; validate anomaly detection methods.  
-- Conduct exploratory **time-series** analysis to identify outbreak patterns.
+- Conduct exploratory time-series analysis to identify outbreak patterns.
 
 **R&D Intern — IPhase Pharma Services**  
 Philadelphia, PA · *May 2025 – Aug 2025*  
-- Assisted **in vitro ADME/toxicology** assays; ensured data integrity under **OECD/ICH** standards.  
+- Assisted in vitro ADME/toxicology assays; ensured data integrity under OECD/ICH standards.  
 - Maintained experimental datasets for pharmacokinetics & genotoxicity studies.  
 - Standardized assay protocols; collaborated on reagent validation.
 
+**Research Assistant — Tsinghua University**  
+Beijing, China · *Jan 2025 – May 2025*  
+- Contributed to a vertical large-model (LLM) project in public health for AI-assisted clinical decision support.
+- Integrated exam data and imaging to explore pathways that reduce misdiagnosis and overtreatment.
+- Collaborated with clinicians and engineers to align modeling with clinical needs.
+
 **Clinical Data Department Intern — Sinovac**  
 Beijing, China · *Jun 2024 – Aug 2024*  
-- Used **SAS** to update clinical data daily for a polyvalent **pneumonia vaccine** program.  
+- Used SAS to update clinical data daily for a polyvalent pneumonia vaccine program.  
 - Built a **Python** tool for medical file renaming and CRF generation, improving data ops efficiency.
 
 **Vaccine Division Intern — Sanofi Pasteur**  
 Beijing, China · *Jul 2023 – Sep 2023*  
-- Re-integrated and analyzed datasets using **SQL**; delivered insights to French HQ for strategy.  
-- Developed a **Python**-based lecturer grading system, improving evaluation accuracy & speed by **80%**.
+- Re-integrated and analyzed datasets using SQL; delivered insights to French HQ for strategy.  
+- Developed a Python-based lecturer grading system, improving evaluation accuracy & speed by 80%.
 
 **Data Collection & Analysis, COVID-19 Special Group — Chinese CDC**  
 Beijing, China · *Mar 2020 – Sep 2020*  
+- Participated in the asset restructuring and listing procedures for China Coal Energy and Xinjiang Korla Pear Industry, providing information search and integration for the project.
+- Facilitated client meetings and presented restructuring proposals, successfully securing approval for asset restructuring.
+
+**Investment Banking Department Intern — CINDA SECURITIES**  
+Beijing, China · *Apr 2023 – Jul 2023*  
 - Aggregated daily COVID-19 case data across provinces with the Chief Epidemiologist Team.  
-- Optimized **Python** pipelines for merging/cleaning; reduced processing time.  
-- Analyzed with **SAS**; produced 20+ reports used for public-health decision support.
+- Optimized Python pipelines for merging/cleaning; reduced processing time.  
+- Analyzed with SAS; produced 20+ reports used for public-health decision support.
 
 ---
 
@@ -62,5 +73,33 @@ Beijing, China · *Mar 2020 – Sep 2020*
 
 **PKU & Yale Global Health Summer Program — Leadership Volunteer**  
 Sichuan, China · *Jun 2024*  
-- Led community projects (agricultural support, education aid) and partnered with local government on recommendations.  
-- Conducted research on agriculture/for
+- Conducted leadership activities such as agricultural support, education aid, and volunteering in local communities.
+- Collaborated with local government officials to provide recommendations for current situations and future development strategies.
+- Performed scientific research in agriculture and forestry industries to study the impact of individual species' health on global health.
+
+**UNIVERSITY OF ROCHESTER Rochester - Chinese Student Association Secretary**  
+Rochester, NY · *Fall 2021 - Fall 2022*  
+- Spearheaded major events such as Freshmen Orientation, Spring Festival Show, and Mid-Autumn Party, attracting nearly 2,000 attendees.
+- Fostered cultural diversity by networking with student organizations from 10+ different countries, leading to cross-cultural collaborations.
+
+**UNIVERSITY OF ROCHESTER Rochester - UR Badminton**  
+Rochester, NY · *Fall 2021 - Fall 2024*  
+- University badminton athlete won the Niagara Cup and finished fourth in the Divison2 of the Eastern Conference.
+
+**Red Cross Organization - Medical Volunteers** 
+China · *2015 - Present* 
+- Led HIV-infected children from Ghana, South Africa, and Zimbabwe to participate in summer camp programs in China.
+- Facilitated the development of education initiatives in impoverished areas and personally go there to help local people develop education.
+- Conduct HIV primary screening programs in different regions.
+- Was invited to participate in the Forum on China-Africa Cooperation.
+
+---
+
+## Skills & Characteristics
+
+- **Language** - Possess professional Chinese language skills and basic French communication skills.
+- **Office Software** - Proficient in various Office software and basic editing skills.
+- **Coding Skill** - Google Advanced Data Analytics Certificate. Proficient using Python, R, SQL and SAS; Computer science skills on JAVA & HTML.
+- **Adaptable and Inquisitive** - Possess a broad range of knowledge and a multi-cultural background, with a strong curiosity for the unknown. Demonstrated ability to solve complex problems using divergent thinking and a positive, solution-oriented mindset.
+- **Marketing** - Led marketing efforts at a organization, secure sponsorships and driving social account growth to over 1M views and 5k+ followers.
+- **Teamwork** - Possess excellent teamwork skills, accept different viewpoints, and be willing to exchange ideas with others.

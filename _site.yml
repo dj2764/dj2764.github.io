@@ -1,20 +1,22 @@
-name: "Daniel Jiao"
+name: "P8105 Data Science I - HW4"
 output_dir: "docs"
 
 navbar:
-  title: "Daniel Jiao"
+  title: "P8105 Data Science I - HW4"
   left:
     - text: "Home"
       href: index.html
-    - text: "Résumé"
+    - text: "Resume"
       href: resume.html
+    - text: "Problem 2"
+      href: Problem2.html
   right:
     - text: "GitHub"
       href: "https://github.com/dj2764"
     - text: "LinkedIn"
       href: "https://www.linkedin.com/in/danieljiao126071/"
     - text: "Email"
-      href: "mailto:ddjiao@cumc.columbia.edu"
+      href: "mailto:dj2764@cumc.columbia.edu"
 
 output:
   html_document:

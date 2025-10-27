@@ -1,5 +1,5 @@
 ---
-title: "Hi, I'm Daniel Jiao"
+title: "Problem 1"
 output: 
   html_document:
     toc: true
@@ -18,11 +18,11 @@ output:
 
 # Welcome
 
-Hi! I’m **Daniel Jiao**, a graduate student at **Columbia University’s Mailman School of Public Health**, pursuing my **M.S. in Biostatistics – Public Health Data Science (PHDS)**.  
+Hi! I’m Daniel Jiao, a graduate student at Columbia University’s Mailman School of Public Health, pursuing my M.S. in Biostatistics – Public Health Data Science (PHDS).  
 
-I earned my **B.S. in Data Science** from the **University of Rochester**, where I concentrated in Economics and Public Health.
+I earned my B.S. in Data Science from the University of Rochester, where I concentrated in Economics and Public Health.
 
-My academic and research interests center on **data-driven public health**, **biostatistics**, and **epidemiological forecasting** — using time series models and machine learning to understand disease patterns and evaluate health policies.
+My academic and research interests center on data-driven public health, biostatistics, and epidemiological forecasting — using time series models and machine learning to understand disease patterns and evaluate health policies.
 
 Outside of academics, I enjoy traveling, photography, and exploring diverse cuisines and cultures.
 
@@ -31,10 +31,10 @@ Outside of academics, I enjoy traveling, photography, and exploring diverse cuis
 ## Explore More
 
 <div style="font-size:1.1em; line-height:1.8;">
-📄 <a href="resume.html">My Résumé</a><br>
+📄 <a href="resume.html">My Resume</a><br>
 💻 <a href="https://github.com/dj2764">GitHub Profile</a><br>
 💼 <a href="https://www.linkedin.com/in/danieljiao126071/">LinkedIn</a><br>
-✉️ <a href="mailto:ddjiao@cumc.columbia.edu">Email Me</a>
+✉️ <a href="mailto:dj2764@cumc.columbia.edu">Email Me</a>
 </div>
 
 ---

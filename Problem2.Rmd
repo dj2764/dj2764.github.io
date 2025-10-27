@@ -1,66 +1,91 @@
 ---
-title: "Résumé"
+title: "Instacart – Plotly Flexdashboard"
 output:
-  html_document:
-    theme: cerulean
-    toc: true
-    toc_float: true
-    css: styles.css
+  flexdashboard::flex_dashboard:
+    orientation: columns
+    vertical_layout: fill
+    theme: cosmo
 ---
 
-406-304-9519 · 
-[ddjiao@cumc.columbia.edu](mailto:dj2764@cumc.columbia.edu) · 
-[github.com/dj2764](https://github.com/dj2764) · 
-[LinkedIn](https://www.linkedin.com/in/danieljiao126071/)
+```{r setup, include=FALSE}
+library(flexdashboard)
+library(tidyverse)
+library(p8105.datasets)
+library(plotly)
+
+data("instacart")
+
+# data clean
+insta <- instacart %>%
+  mutate(
+    order_dow = factor(order_dow, levels = 0:6,
+                       labels = c("Sun","Mon","Tue","Wed","Thu","Fri","Sat"))
+  )
+
+set.seed(1)
+insta_small <- insta %>% slice_sample(n = 80000)
+```
 
 
----
+Problem 2 
+-----------------------------------------------------------------------
+### Chart A
+```{r echo=FALSE}
+insta_small %>%
+mutate(text_label = paste0("Product: ", product_name,
+"<br>Hour: ", order_hour_of_day,
+"<br>Add-to-cart: ", add_to_cart_order)) %>%
+plot_ly(
+x = ~order_hour_of_day, y = ~add_to_cart_order,
+type = "scatter", mode = "markers",
+color = ~reordered, colors = "Set2",
+text = ~text_label, hoverinfo = "text", alpha = 0.5
+) %>%
+layout(
+xaxis = list(title = "Hour of Day"),
+yaxis = list(title = "Add-to-Cart Order"),
+title = "Cart Position vs Purchase Time (sampled)"
+)
 
-## Education
+```
 
-**Columbia University Irving Medical Center** — *M.S. in Biostatistics (PHDS Track)*  
-New York, NY · *Expected May 2027*
 
-**University of Rochester** — *B.S. in Data Science (Applications in Economics & Public Health)*  
-Rochester, NY · *Dec 2024*
+### Chart B
+```{r echo=FALSE}
+insta %>%
+filter(!is.na(days_since_prior_order)) %>%
+plot_ly(
+x = ~order_dow, y = ~days_since_prior_order,
+type = "box", color = ~order_dow
+) %>%
+layout(
+xaxis = list(title = "Day of Week"),
+yaxis = list(title = "Days Since Prior Order"),
+showlegend = FALSE,
+title = "Recency by Weekday"
+)
 
----
+```
 
-## Experience
 
-**Research Assistant, Infectious Disease Surveillance — Peking Union Medical College**  
-Beijing, China · *Aug 2025 – Present*  
-- Support intelligent surveillance for infectious diseases (automatic detection & early warning).  
-- Lead data acquisition/cleaning; validate anomaly detection methods.  
-- Conduct exploratory **time-series** analysis to identify outbreak patterns.
+### Chart C
+```{r echo=FALSE}
+insta %>%
+count(product_name, sort = TRUE) %>%
+slice_head(n = 15) %>%
+mutate(product_name = fct_reorder(product_name, n)) %>%
+plot_ly(
+  x = ~product_name, y = ~n,
+  type = "bar", color = ~product_name, colors = "viridis"
+)%>%
+layout(
+xaxis = list(title = "", tickangle = -45),
+yaxis = list(title = "Count"),
+showlegend = FALSE,
+title = "Top 15 Products"
+)
 
-**R&D Intern — IPhase Pharma Services**  
-Philadelphia, PA · *May 2025 – Aug 2025*  
-- Assisted **in vitro ADME/toxicology** assays; ensured data integrity under **OECD/ICH** standards.  
-- Maintained experimental datasets for pharmacokinetics & genotoxicity studies.  
-- Standardized assay protocols; collaborated on reagent validation.
+```
 
-**Clinical Data Department Intern — Sinovac**  
-Beijing, China · *Jun 2024 – Aug 2024*  
-- Used **SAS** to update clinical data daily for a polyvalent **pneumonia vaccine** program.  
-- Built a **Python** tool for medical file renaming and CRF generation, improving data ops efficiency.
 
-**Vaccine Division Intern — Sanofi Pasteur**  
-Beijing, China · *Jul 2023 – Sep 2023*  
-- Re-integrated and analyzed datasets using **SQL**; delivered insights to French HQ for strategy.  
-- Developed a **Python**-based lecturer grading system, improving evaluation accuracy & speed by **80%**.
-
-**Data Collection & Analysis, COVID-19 Special Group — Chinese CDC**  
-Beijing, China · *Mar 2020 – Sep 2020*  
-- Aggregated daily COVID-19 case data across provinces with the Chief Epidemiologist Team.  
-- Optimized **Python** pipelines for merging/cleaning; reduced processing time.  
-- Analyzed with **SAS**; produced 20+ reports used for public-health decision support.
-
----
-
-## Leadership & Service
-
-**PKU & Yale Global Health Summer Program — Leadership Volunteer**  
-Sichuan, China · *Jun 2024*  
-- Led community projects (agricultural support, education aid) and partnered with local government on recommendations.  
-- Conducted research on agriculture/for
+rmarkdown::render("dashboard_template.Rmd", output_format = "flexdashboard::flex_dashboard")
