@@ -24,7 +24,7 @@ insta <- instacart %>%
   )
 
 set.seed(1)
-insta_small <- insta %>% slice_sample(n = 80000)
+insta_small <- insta %>% slice_sample(n = 5000)
 ```
 
 

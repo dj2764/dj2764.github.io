@@ -2,7 +2,4 @@
 .Rhistory
 .RData
 .Ruserdata
-docs/*
-!docs/index.html
-!docs/resume.html
-!docs/Problem2.html
+
