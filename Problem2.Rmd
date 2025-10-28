@@ -1,5 +1,6 @@
 ---
 title: "Instacart – Plotly Flexdashboard"
+site: false
 output:
   flexdashboard::flex_dashboard:
     orientation: columns
@@ -27,7 +28,7 @@ insta_small <- insta %>% slice_sample(n = 80000)
 ```
 
 
-Problem 2 
+Problem 2 {data-width=650}
 -----------------------------------------------------------------------
 ### Chart A
 ```{r echo=FALSE}

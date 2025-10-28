@@ -1,5 +1,6 @@
 name: "P8105 Data Science I - HW4"
 output_dir: "docs"
+exclude: ["Problem2.Rmd", "Problem2.html"]
 
 navbar:
   title: "P8105 Data Science I - HW4"
