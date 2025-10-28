@@ -9,7 +9,7 @@ output:
 ---
 
 <div style="text-align:center;">
-  <img src="Daniel Jiao.png" alt="Daniel Jiao" width="160" style="border-radius:50%; margin-bottom:15px;">
+  <img src="img/daniel-jiao.png" width="160" style="border-radius:50%; margin-bottom:15px;">
   <h1 style="margin-bottom:0;">Hi, I'm Daniel Jiao</h1>
   <h4 style="color:gray;">M.S. Biostatistics – Public Health Data Science | Columbia University</h4>
 </div>
